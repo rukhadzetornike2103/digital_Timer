@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    background-color: grey;
+}
+
+#clock-container {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#clock{
+    font-family: fantasy;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    backdrop-filter: blur(2px);
+    color: rgb(103, 1, 1);
+
+    width: 100%;
+    
+}
